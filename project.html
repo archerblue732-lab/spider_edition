@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read a detailed automation project brief by Mubashir Khalil.">
+  <meta name="theme-color" content="#0c080c">
+  <title>Project brief - Mubashir Khalil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <script>try { if (localStorage.getItem('portfolio-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}</script>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html"><span>Mubashir Khalil</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+      </nav>
+      <button type="button" class="button button-small" data-contact>Let's talk</button>
+      <button type="button" class="theme-toggle" aria-label="Use light theme" title="Use light theme">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <g class="theme-sun">
+            <circle cx="12" cy="12" r="4.25"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+          </g>
+          <path class="theme-moon" d="M20.85 13.45A9 9 0 0 1 10.55 3.15a9 9 0 1 0 10.3 10.3Z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap project-page" id="main">
+    <a class="project-back" href="portfolio.html">
+      <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12.5 4.5 7 10l5.5 5.5"/>
+      </svg>
+      Back to Portfolio
+    </a>
+    <article class="project-reading" id="project-reading" hidden aria-labelledby="project-title">
+      <header class="project-hero">
+        <div class="project-cover">
+          <svg class="cover-art" viewBox="0 0 840 220" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <g id="cover-sweep">
+                <path fill="var(--arc-base)" d="M0 0H248C125 6 39 57 0 132Z"/>
+                <path fill="var(--arc-mid)" d="M0 0H182C88 13 29 53 0 102Z"/>
+                <path fill="var(--arc-light)" d="M0 78Q56 16 181 0H142Q47 16 0 47Z"/>
+                <path fill="none" stroke="var(--accent)" stroke-width="1.5" d="M0 79Q57 14 186 0"/>
+                <path fill="none" stroke="var(--arc-mid)" d="M0 149Q42 26 287 0"/>
+              </g>
+            </defs>
+            <use href="#cover-sweep"/>
+            <use href="#cover-sweep" transform="translate(840 220) scale(-.86 -.75)"/>
+          </svg>
+          <ol class="cover-workflow" id="cover-workflow" aria-label="Workflow tools"></ol>
+        </div>
+        <h1 id="project-title"></h1>
+      </header>
+      <div class="case-rail">
+        <aside class="project-sidebar" aria-label="Project details">
+          <button type="button" class="case-toggle" aria-expanded="false" aria-controls="case-guide">Project guide</button>
+          <div id="case-guide">
+            <nav class="case-nav" aria-label="On this page">
+              <h2>On this page</h2>
+              <a href="#project-overview" aria-current="location">Project overview</a>
+              <a href="#project-tools-title">Technology stack</a>
+              <a href="#project-flow-title">Execution flow</a>
+              <a href="#project-outcome-title">Results &amp; impact</a>
+            </nav>
+            <section aria-labelledby="project-categories-title">
+              <h2 id="project-categories-title">Categories</h2>
+              <ul id="project-categories"></ul>
+            </section>
+            <section aria-labelledby="project-stack-title">
+              <h2 id="project-stack-title">Tools &amp; integrations</h2>
+              <ul id="project-stack"></ul>
+            </section>
+            <button type="button" class="case-button case-primary" data-contact>Discuss a Similar Project</button>
+          </div>
+        </aside>
+      </div>
+      <div class="project-content">
+        <section class="project-section" aria-labelledby="project-overview">
+          <h2 id="project-overview">Project overview</h2>
+          <div id="project-overview-copy" class="case-grid"></div>
+          <details class="case-notes">
+            <summary>Implementation details</summary>
+            <div id="case-detail"></div>
+          </details>
+        </section>
+        <section class="project-section" aria-labelledby="project-tools-title">
+          <h2 id="project-tools-title">Technology stack</h2>
+          <ul class="case-grid" id="project-tools"></ul>
+        </section>
+        <section class="project-section" aria-labelledby="project-flow-title">
+          <h2 id="project-flow-title">Execution flow</h2>
+          <ol id="project-flow" aria-label="Execution flow"></ol>
+        </section>
+        <section class="project-section" aria-labelledby="project-outcome-title">
+          <h2 id="project-outcome-title">Results &amp; business impact</h2>
+          <ul id="case-benefits" class="case-grid"></ul>
+          <p id="project-outcome"></p>
+        </section>
+      </div>
+      <section class="case-cta" aria-labelledby="case-cta-title">
+        <svg aria-hidden="true" viewBox="0 0 390 270" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M0 135h130c50 0 45-94 102-94h170M130 135h270M130 135c50 0 45 94 102 94h170"/>
+          <path d="M180 135c52 0 38-44 100-44h120M180 135c52 0 38 44 100 44h120" stroke-dasharray="4 6"/>
+          <g fill="var(--page)">
+            <circle cx="130" cy="135" r="30"/><circle cx="254" cy="41" r="11"/>
+            <circle cx="290" cy="135" r="18"/><circle cx="254" cy="229" r="11"/>
+          </g>
+          <path d="M134 117l-17 21h12l-3 15 17-22h-12z" fill="currentColor"/>
+          <path d="m282 135 6 6 11-12" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <h2 id="case-cta-title">Ready to Automate Your Workflow?</h2>
+        <p>Let's build a custom automation solution tailored to your business processes.</p>
+        <div>
+          <button type="button" class="case-button case-primary" data-contact>Discuss Your Project</button>
+          <a class="case-button" href="portfolio.html">Explore More Projects</a>
+        </div>
+      </section>
+      <section class="client-results" id="client-results" aria-label="Clients and projects">
+        <p><strong><b data-count>10</b><span>+</span></strong> Satisfied clients</p>
+        <svg viewBox="0 0 220 80" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M8 12h32c28 0 26 28 54 28h32c28 0 26-28 54-28h32M8 68h32c28 0 26-28 54-28h32c28 0 26 28 54 28h32M28 40h164" opacity=".5"/>
+          <g fill="var(--surface)">
+            <circle cx="8" cy="12" r="4"/><circle cx="8" cy="68" r="4"/>
+            <circle cx="212" cy="12" r="4"/><circle cx="212" cy="68" r="4"/>
+            <circle cx="28" cy="40" r="4"/><circle cx="192" cy="40" r="4"/>
+            <circle cx="110" cy="40" r="17"/>
+          </g>
+          <path d="m103 40 5 5 9-10" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <p><strong><b data-count>25</b><span>+</span></strong> Completed projects</p>
+      </section>
+    </article>
+    <section class="project-not-found" id="project-not-found" hidden aria-labelledby="project-not-found-title">
+      <h1 id="project-not-found-title">Project not found</h1>
+      <p>Choose a project from the portfolio to read its brief.</p>
+    </section>
+    <noscript><p>Enable JavaScript to read the project brief.</p></noscript>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="#top"><span>Mubashir Khalil</span></a>
+    <span>© 2026 Mubashir Khalil</span>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
+  <dialog id="contact-dialog" aria-labelledby="inquiry-title">
+    <form method="dialog" class="dialog-close"><button aria-label="Close contact form">Close</button></form>
+    <h2 id="inquiry-title">Tell me about your workflow</h2>
+  </dialog>
+  <script>
+    const MAKE_WEBHOOK_URL = "https://hook.eu2.make.com/3d6pskw4te1hku4bisk2hfuanvilad87";
+
+  </script>
+</body>
+</html>
